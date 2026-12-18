@@ -1,28 +1,21 @@
 class Solution {
 public:
     bool isPalindrome(int x) {
-
-        // Negative numbers are not palindrome
-        // Numbers ending with 0 are not palindrome (except 0)
-        if (x < 0 || (x % 10 == 0 && x != 0)) {
+        if (x < 0) {              // Negative numbers are not palindrome
             return false;
         }
-
-        int rev = 0;
-
-        // Reverse only half
-        while (x > rev) {
-
+        int original = x;         // Store original number
+        int rev = 0;              // Store reversed number
+        while (x != 0) {
             int digit = x % 10;   // Get last digit
+            if (rev > INT_MAX / 10) {   // Prevent overflow
+                return false;
+            }
+            rev = rev * 10 + digit;     // Build reverse
 
-            rev = rev * 10 + digit; // Build reverse
-
-            x = x / 10;            // Remove last digit
+            x /= 10;                    // Remove last digit
         }
-
-        // For even digits: x == rev
-        // For odd digits: x == rev/10 (middle digit removed)
-        if (x == rev || x == rev / 10) {
+        if (original == rev) {    // Compare original and reverse
             return true;
         }
         else {
