@@ -7,12 +7,16 @@ public:
 
             int digit = x % 10;   // Get last digit
 
-            if (rev > INT_MAX / 10 || (rev == INT_MAX / 10 && digit > 7))
-                return 0;        //Positive overflow = Exceeds max limit
+            if (rev > INT_MAX / 10 || (rev == INT_MAX / 10 && digit > 7)){    //Positive overflow = Exceeds max limit
+                return 0;
 
+            }
 
-            if (rev < INT_MIN / 10 || (rev == INT_MIN / 10 && digit < -8))
-                return 0;        // Negative overflow = Below min limit
+            if (rev < INT_MIN / 10 || (rev == INT_MIN / 10 && digit < -8)){ // Negative overflow = Below min limit
+                 return 0; 
+
+            }
+                      
 
             rev = rev * 10 + digit; // Build reverse
 
