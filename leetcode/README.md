@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0005-longest-palindromic-substring) |
+| [0020-valid-parentheses](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0020-valid-parentheses) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -32,4 +33,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0011-container-with-most-water) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
