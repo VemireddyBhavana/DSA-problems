@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0011-container-with-most-water) |
+| [1031-add-to-array-form-of-integer](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/1031-add-to-array-form-of-integer) |
 ## Hash Table
 |  |
 | ------- |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0009-palindrome-number) |
 | [0258-add-digits](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0258-add-digits) |
+| [1031-add-to-array-form-of-integer](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/1031-add-to-array-form-of-integer) |
 | [1406-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/1406-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [3371-harshad-number](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/3371-harshad-number) |
 ## Simulation
