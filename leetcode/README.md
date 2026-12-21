@@ -7,11 +7,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0011-container-with-most-water) |
+| [0229-majority-element-ii](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0229-majority-element-ii) |
 | [1031-add-to-array-form-of-integer](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/1031-add-to-array-form-of-integer) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0001-two-sum) |
+| [0229-majority-element-ii](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0229-majority-element-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -59,4 +61,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0258-add-digits) |
+## Sorting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0229-majority-element-ii) |
+## Counting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0229-majority-element-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
