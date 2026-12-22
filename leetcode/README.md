@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0011-container-with-most-water) |
 | [0229-majority-element-ii](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0229-majority-element-ii) |
+| [0238-product-of-array-except-self](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0238-product-of-array-except-self) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0442-find-all-duplicates-in-an-array) |
 | [1031-add-to-array-form-of-integer](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/1031-add-to-array-form-of-integer) |
 ## Hash Table
@@ -76,4 +77,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0229-majority-element-ii) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
