@@ -10,6 +10,15 @@
         "stars": "1★",
         "tier": "Beginner Level"
       },
+      "SHOOTSTREAK - SHOOTSTREAK": {
+        "category": "star1",
+        "date": "2026-12-23T14:35:18.806Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "TWOCOUPONS - TWOCOUPONS": {
         "category": "star1",
         "date": "2026-12-23T14:35:00.048Z",
@@ -19,18 +28,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "SHOOTSTREAK - SHOOTSTREAK": {
+      "PERMGRID - PERMGRID": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-23T14:35:18.806Z"
+        "date": "2026-12-23T14:35:29.965Z"
       }
     },
-    "solved": 3,
-    "star1": 3,
+    "solved": 4,
+    "star1": 4,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
