@@ -11,17 +11,26 @@
         "tier": "Beginner Level"
       },
       "TWOCOUPONS - TWOCOUPONS": {
+        "category": "star1",
+        "date": "2026-12-23T14:35:00.048Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
+      "SHOOTSTREAK - SHOOTSTREAK": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-23T14:35:00.048Z"
+        "date": "2026-12-23T14:35:18.806Z"
       }
     },
-    "solved": 2,
-    "star1": 2,
+    "solved": 3,
+    "star1": 3,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
