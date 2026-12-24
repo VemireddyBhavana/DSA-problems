@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0238-product-of-array-except-self) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0442-find-all-duplicates-in-an-array) |
 | [1031-add-to-array-form-of-integer](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/1031-add-to-array-form-of-integer) |
+| [2106-find-greatest-common-divisor-of-array](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/2106-find-greatest-common-divisor-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0258-add-digits) |
 | [1031-add-to-array-form-of-integer](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/1031-add-to-array-form-of-integer) |
 | [1406-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/1406-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [2106-find-greatest-common-divisor-of-array](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/2106-find-greatest-common-divisor-of-array) |
 | [3371-harshad-number](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/3371-harshad-number) |
 ## Simulation
 |  |
@@ -64,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0258-add-digits) |
+| [2106-find-greatest-common-divisor-of-array](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/2106-find-greatest-common-divisor-of-array) |
 ## Sorting
 |  |
 | ------- |
@@ -81,4 +84,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0238-product-of-array-except-self) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2106-find-greatest-common-divisor-of-array](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/2106-find-greatest-common-divisor-of-array) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2106-find-greatest-common-divisor-of-array](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/2106-find-greatest-common-divisor-of-array) |
 <!---LeetCode Topics End-->
