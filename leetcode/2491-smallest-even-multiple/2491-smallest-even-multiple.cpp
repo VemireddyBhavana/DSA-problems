@@ -8,3 +8,6 @@ public:
         return n * 2;
     }
 };
+
+//  time complexity:- O(1)
+// The code performs only constant operations without any loop
