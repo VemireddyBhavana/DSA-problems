@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0020-valid-parentheses) |
+| [4275-traffic-signal-color](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/4275-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -59,10 +60,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2106-find-greatest-common-divisor-of-array](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/2106-find-greatest-common-divisor-of-array) |
 | [2491-smallest-even-multiple](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/2491-smallest-even-multiple) |
 | [3371-harshad-number](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/3371-harshad-number) |
+| [4275-traffic-signal-color](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/4275-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0258-add-digits) |
+| [4275-traffic-signal-color](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/4275-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
