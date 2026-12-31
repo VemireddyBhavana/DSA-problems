@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0238-product-of-array-except-self) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0442-find-all-duplicates-in-an-array) |
+| [0739-daily-temperatures](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0739-daily-temperatures) |
 | [1031-add-to-array-form-of-integer](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/1031-add-to-array-form-of-integer) |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/2106-find-greatest-common-divisor-of-array) |
 ## Hash Table
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0020-valid-parentheses) |
+| [0739-daily-temperatures](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0739-daily-temperatures) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -97,4 +99,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/2106-find-greatest-common-divisor-of-array) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
