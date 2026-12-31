@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0011-container-with-most-water) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0150-evaluate-reverse-polish-notation) |
 | [0229-majority-element-ii](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0238-product-of-array-except-self) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0442-find-all-duplicates-in-an-array) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0020-valid-parentheses) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0150-evaluate-reverse-polish-notation) |
 | [0739-daily-temperatures](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0739-daily-temperatures) |
 ## Bracket Sequences
 |  |
@@ -56,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0009-palindrome-number) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0150-evaluate-reverse-polish-notation) |
 | [0258-add-digits](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0258-add-digits) |
 | [1031-add-to-array-form-of-integer](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/1031-add-to-array-form-of-integer) |
 | [1406-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/1406-subtract-the-product-and-sum-of-digits-of-an-integer) |
