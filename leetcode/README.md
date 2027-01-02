@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0020-valid-parentheses) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0150-evaluate-reverse-polish-notation) |
+| [0225-implement-stack-using-queues](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0225-implement-stack-using-queues) |
 | [0739-daily-temperatures](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0739-daily-temperatures) |
 ## Bracket Sequences
 |  |
@@ -106,4 +107,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0739-daily-temperatures) |
+## Design
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0225-implement-stack-using-queues) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/VemireddyBhavana/DSA-problems/tree/master/LeetCode/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
